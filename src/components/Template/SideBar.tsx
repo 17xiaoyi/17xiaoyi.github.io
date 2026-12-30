@@ -63,13 +63,13 @@ const SideBar: React.FC = () => {
           </ul> */}
       {/* </section> */}
 
-      <section id="footer">
+      {/* <section id="footer">
         {/* <ContactIcons /> */}
         <p className="copyright">
           {/* &copy; Michael D&apos;Angelo <a href="https://mldangelo.com/" target="_blank" rel="noopener noreferrer">mldangelo.com</a>. */}
           Source code of this website is available <a href="https://github.com/mldangelo/personal-site" target="_blank" rel="noopener noreferrer">here</a>.
         </p>
-      </section>
+      </section> */}
     </section>
     // </PageWrapper>
   );
