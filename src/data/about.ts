@@ -1,6 +1,6 @@
 export const aboutMarkdown = `# Research
 
-- *Cylindrical Simons cones at singular points and at infinity* (with X. Zhao), [arXiv:2612.29313](https://arxiv.org/abs/2612.29313).
+- *Cylindrical Simons cones at singular points and at infinity* (with [X. Zhao](https://sites.google.com/view/xinrui-zhao/home?authuser=0)), [arXiv:2612.29313](https://arxiv.org/abs/2612.29313).
 - *Optimal regularity for the arrival time equation* (with [J. Zhu](https://sites.google.com/view/jingzezhu/home/)), [arXiv:2609.31610](https://arxiv.org/abs/2609.31610).
 - *General regularity obstructions for the arrival time equation* (with [J. Zhu](https://sites.google.com/view/jingzezhu/home/)), [arXiv:2609.31599](https://arxiv.org/abs/2609.31599).
 - *Regularity of Einstein 5-manifolds via 4-dimensional gap theorems* (with [T. Ozuch](https://tristanozuch.github.io/)), [arXiv:2512.21317](https://arxiv.org/abs/2512.21317).
